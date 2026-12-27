@@ -1,12 +1,14 @@
 ## Алексей Булгарин
 
-**B2B-продажи в IT · Фулстек-разработка** &nbsp; [Telegram @tyhhgko](https://t.me/tyhhgko)
+**B2B-продажи в IT · Фулстек-разработка** &nbsp; [Написать в Telegram](https://t.me/tyhhgko)
 
-Веду переговоры с CTO и основателями компаний. Уточняю задачу, оцениваю объём интеграции и обсуждаю сроки с инженерами. В Teachly показываю онлайн-школам, как подключить учебные модули через API, и согласовываю условия платного пилота.
+Веду переговоры с CTO и основателями компаний. Уточняю задачи, оцениваю объём интеграции и обсуждаю сроки с инженерами. В Teachly показываю онлайн-школам, как подключить учебные модули через API, и согласовываю условия платного пилота.
 
 Разрабатываю интерфейсы на **TypeScript, React и Next.js**, серверные API на **Node.js и NestJS**. Работаю с **PostgreSQL** и **Python**.
 
 ### Примеры работы
 
-- **[Платформа домашних тестов](https://github.com/AlekseyBulgarin/student-home-tests-platform)** — как разделить доступ преподавателя и ученика и сохранить результаты при изменении теста. [Модель доступа](https://github.com/AlekseyBulgarin/student-home-tests-platform/blob/HEAD/docs/access-control.md)
-- **[Анализ учебных текстов](https://github.com/AlekseyBulgarin/AI_detector)** — как объяснить, что именно стоит проверить в тексте и когда данных для оценки недостаточно. [Алгоритм на Python](https://github.com/AlekseyBulgarin/AI_detector/blob/HEAD/src/signals.py)
+| Проект | Что можно проверить | Реализация |
+| --- | --- | --- |
+| [Домашние тесты](https://github.com/AlekseyBulgarin/student-home-tests-platform) | [Как сервер оценивает полный и частичный ответ](https://github.com/AlekseyBulgarin/student-home-tests-platform#пример-оценивания) | [TypeScript](https://github.com/AlekseyBulgarin/student-home-tests-platform/blob/HEAD/supabase/functions/_shared/domain.ts) |
+| [Анализ текста](https://github.com/AlekseyBulgarin/AI_detector) | [Как повторы влияют на оценку и когда данных недостаточно](https://github.com/AlekseyBulgarin/AI_detector#пример-анализа) | [Python](https://github.com/AlekseyBulgarin/AI_detector/blob/HEAD/src/signals.py) |
