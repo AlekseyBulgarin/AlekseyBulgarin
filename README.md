@@ -1,9 +1,12 @@
-## B2B-продажи в IT и фулстек-разработка
+## Алексей Булгарин
 
-Нахожу клиентов через холодные обращения и рекомендации. Назначаю встречи с CTO и основателями, уточняю сроки и объём работ, выясняю, каких специалистов не хватает команде. Провожу рабочие встречи с инженерами и веду переговоры до подписания договора.
+**B2B-продажи в IT · Фулстек-разработка** &nbsp; [Telegram @tyhhgko](https://t.me/tyhhgko)
 
-В **Teachly** продаю учебные модули онлайн-школам. Показываю продукт на задачах клиента, согласовываю интеграцию по API и условия платного пилота.
+Веду переговоры с CTO и основателями компаний. Уточняю задачу, оцениваю объём интеграции и обсуждаю сроки с инженерами. В Teachly показываю онлайн-школам, как подключить учебные модули через API, и согласовываю условия платного пилота.
 
-**Стек** · TypeScript, React, Next.js, Node.js, NestJS, PostgreSQL, Python. Использую ИИ-инструменты в разработке.
+Разрабатываю интерфейсы на **TypeScript, React и Next.js**, серверные API на **Node.js и NestJS**. Работаю с **PostgreSQL** и **Python**.
 
-[Telegram · @tyhhgko](https://t.me/tyhhgko) · [Примеры кода](https://github.com/AlekseyBulgarin?tab=repositories)
+### Примеры работы
+
+- **[Платформа домашних тестов](https://github.com/AlekseyBulgarin/student-home-tests-platform)** — как разделить доступ преподавателя и ученика и сохранить результаты при изменении теста. [Модель доступа](https://github.com/AlekseyBulgarin/student-home-tests-platform/blob/HEAD/docs/access-control.md)
+- **[Анализ учебных текстов](https://github.com/AlekseyBulgarin/AI_detector)** — как объяснить, что именно стоит проверить в тексте и когда данных для оценки недостаточно. [Алгоритм на Python](https://github.com/AlekseyBulgarin/AI_detector/blob/HEAD/src/signals.py)
